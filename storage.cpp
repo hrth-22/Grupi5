@@ -1,5 +1,5 @@
-    }
-    return true;
+      }
+      return true;
 }
 
 bool loadFromFile(std::vector<Student>& list, const std::string& path) {
