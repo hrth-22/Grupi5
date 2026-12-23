@@ -38,4 +38,4 @@ double averageGrade(const std::vector<Student>& list) {
     double sum = 0.0;
     for (const auto& s : list) sum += s.getGrade();
     return sum / list.size();
-}S
+}
